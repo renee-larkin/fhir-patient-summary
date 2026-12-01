@@ -31,7 +31,6 @@ pip3 install requests streamlit
 python3 -m streamlit run hello_fhir.py
 ```
 
-The page opens in your browser at `http://localhost:8501`.
 
 ## Tech
 
