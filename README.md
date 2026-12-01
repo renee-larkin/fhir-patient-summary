@@ -39,8 +39,3 @@ The page opens in your browser at `http://localhost:8501`.
 - Streamlit for the web page
 - FHIR server: https://r4.smarthealthit.org
 
-## Next steps
-
-- [ ] Filter out patients with incomplete records
-- [ ] Select a patient to view their medications (`MedicationRequest`), allergies (`AllergyIntolerance`), and lab results (`Observation`)
-- [ ] Add an AI-generated plain-language summary of the patient's record
