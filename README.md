@@ -1,4 +1,3 @@
-# fair-patient-summary
 # FHIR Patient Summary
 
 A small Python app that pulls patient data from a public FHIR R4 server and displays it on a webpage.
@@ -39,8 +38,3 @@ python3 -m streamlit run hello_fhir.py
 - Streamlit for the web page
 - FHIR server: https://r4.smarthealthit.org
 
-## Next steps
-
-- [ ] Filter out patients with incomplete records
-- [ ] Select a patient to view their medications (`MedicationRequest`), allergies (`AllergyIntolerance`), and lab results (`Observation`)
-- [ ] Add an AI-generated plain-language summary of the patient's record
