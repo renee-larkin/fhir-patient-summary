@@ -1,4 +1,3 @@
-# fair-patient-summary
 # FHIR Patient Summary
 
 A small Python app that pulls patient data from a public FHIR R4 server and displays it on a webpage.
